@@ -7,6 +7,7 @@ import { Separator } from "@/components/ui/separator";
 
 const company = [
   { label: "About", href: "/about" },
+  { label: "Our Work", href: "/projects" },
   { label: "Services", href: "/services" },
   { label: "Contact", href: "/contact" },
 ];

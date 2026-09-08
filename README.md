@@ -35,3 +35,4 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
+in the project section we need to add anotther project called pass bangla which is deployed https://passbangla.com/ and we need u to generate case study for this project and display in the projects section and make sure see all button in projects takes to a page where we shocase all projects right now it does not work

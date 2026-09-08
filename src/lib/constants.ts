@@ -354,6 +354,26 @@ export const TESTIMONIALS: Testimonial[] = [
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
+    id: "tourticketz",
+    title: "TourTicketz",
+    category: "SaaS Platform",
+    description: "A booking and ticketing platform for tour operators and attractions — a branded storefront on your own domain, capacity-controlled schedules, checkout into your own Stripe account, QR redemption at the door, and a double-entry back office behind it.",
+    tags: ["Next.js", "NestJS", "Prisma", "PostgreSQL", "Stripe"],
+    gradient: "from-violet-600 to-indigo-500",
+    slug: "tourticketz",
+    previewImage: "/projects/tourticketz/hero.png",
+  },
+  {
+    id: "passbangla",
+    title: "PassBangla",
+    category: "Security Product",
+    description: "A team password manager built in Bengali and English — an encrypted vault with sharing, TOTP codes and breach monitoring, reached from a web app, an installable PWA or a Chrome/Firefox extension.",
+    tags: ["Next.js", "tRPC", "Prisma", "WebAuthn", "WXT"],
+    gradient: "from-fuchsia-600 to-purple-500",
+    slug: "passbangla",
+    previewImage: "/projects/passbangla/hero.png",
+  },
+  {
     id: "cap-telegram-bot",
     title: "Telegram Bots & Chat Consoles",
     category: "Bots & Automation",
