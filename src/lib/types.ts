@@ -10,30 +10,6 @@ export interface Service {
   color: string;
 }
 
-export interface TeamMember {
-  id: string;
-  name: string;
-  role: string;
-  bio: string;
-  initials: string;
-  gradient: string;
-  socials: {
-    linkedin?: string;
-    github?: string;
-    twitter?: string;
-  };
-}
-
-export interface Testimonial {
-  id: string;
-  quote: string;
-  author: string;
-  role: string;
-  company: string;
-  rating: number;
-  initials: string;
-}
-
 export interface PortfolioItem {
   id: string;
   title: string;
@@ -44,13 +20,6 @@ export interface PortfolioItem {
   slug?: string;
   previewImage?: string;
   link?: string;
-}
-
-export interface Stat {
-  value: number;
-  suffix: string;
-  label: string;
-  description: string;
 }
 
 export interface ProcessStep {

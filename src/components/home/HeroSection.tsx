@@ -194,23 +194,6 @@ export function HeroSection() {
             <Link href="/services">Explore Services</Link>
           </Button>
         </motion.div>
-
-        {/* Micro stats */}
-        <motion.div
-          variants={fadeUp}
-          className="mt-14 flex flex-wrap items-center justify-center gap-8"
-        >
-          {[
-            { value: "150+", label: "Projects Delivered" },
-            { value: "50+", label: "Happy Clients" },
-            { value: "8+", label: "Years Experience" },
-          ].map((stat) => (
-            <div key={stat.label} className="text-center">
-              <p className="font-display text-2xl font-bold gradient-text">{stat.value}</p>
-              <p className="mt-0.5 text-xs text-text-muted">{stat.label}</p>
-            </div>
-          ))}
-        </motion.div>
       </motion.div>
 
       {/* Scroll indicator */}

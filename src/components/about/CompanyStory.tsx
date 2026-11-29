@@ -40,10 +40,9 @@ export function CompanyStory() {
                 better way.
               </p>
               <p>
-                Over 8 years, we&apos;ve partnered with local shops, clinics, service providers,
-                and online stores across dozens of industries. Every project has made us
-                sharper, faster, and better at building software that fits a business
-                budget without cutting corners on quality.
+                We partner with local shops, clinics, service providers, and online stores.
+                Every project makes us sharper, faster, and better at building software that
+                fits a business budget without cutting corners on quality.
               </p>
               <p>
                 Today, our team of designers, engineers, and strategists operates as an
@@ -144,16 +143,6 @@ export function CompanyStory() {
                   {"</>"}
                 </motion.text>
               </svg>
-
-              {/* Floating stats on illustration */}
-              <div className="absolute top-4 right-4 rounded-lg border border-bg-border bg-bg-base/80 px-3 py-2 text-xs backdrop-blur-sm">
-                <p className="text-brand-blue font-semibold">8+ Years</p>
-                <p className="text-text-muted">Experience</p>
-              </div>
-              <div className="absolute bottom-4 left-4 rounded-lg border border-bg-border bg-bg-base/80 px-3 py-2 text-xs backdrop-blur-sm">
-                <p className="text-brand-purple font-semibold">150+ Projects</p>
-                <p className="text-text-muted">Delivered</p>
-              </div>
             </div>
           </motion.div>
         </div>

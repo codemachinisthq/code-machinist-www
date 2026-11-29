@@ -1,9 +1,6 @@
 import type {
   Service,
-  TeamMember,
-  Testimonial,
   PortfolioItem,
-  Stat,
   ProcessStep,
   NavLink,
   TechCategory,
@@ -267,13 +264,6 @@ export const SERVICES: Service[] = [
   },
 ];
 
-export const STATS: Stat[] = [
-  { value: 150, suffix: "+", label: "Projects Delivered", description: "Across 20+ industries" },
-  { value: 50, suffix: "+", label: "Happy Clients", description: "Local shops to growing businesses" },
-  { value: 8, suffix: "+", label: "Years Experience", description: "Building software for business" },
-  { value: 99, suffix: "%", label: "Client Retention", description: "Long-term partnerships" },
-];
-
 export const PROCESS_STEPS: ProcessStep[] = [
   {
     number: "01",
@@ -316,39 +306,6 @@ export const PROCESS_STEPS: ProcessStep[] = [
     description:
       "We don't disappear after launch. Retainer plans, SLA-backed support, and continuous improvement keep your product ahead of the curve.",
     icon: "HeartHandshake",
-  },
-];
-
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    id: "t1",
-    quote:
-      "Code Machinist turned our booking mess into a simple app our clients actually use, in just 10 weeks. No agency jargon — just clear updates and a product that works.",
-    author: "Sarah Chen",
-    role: "Owner",
-    company: "Chen Family Dental",
-    rating: 5,
-    initials: "SC",
-  },
-  {
-    id: "t2",
-    quote:
-      "Our online store went from a 2-second load time to under 0.8 seconds after their rebuild. Online sales were up 34% the following quarter, and we finally rank on Google for our own products.",
-    author: "Marcus Williams",
-    role: "Owner",
-    company: "Drifter Outdoor Co.",
-    rating: 5,
-    initials: "MW",
-  },
-  {
-    id: "t3",
-    quote:
-      "The AI chatbot they built answers 70% of our customer questions automatically. As a five-person team, that's given us our evenings back — and customers still get answers instantly.",
-    author: "Priya Patel",
-    role: "Founder",
-    company: "SupportFlow Studio",
-    rating: 5,
-    initials: "PP",
   },
 ];
 
@@ -399,58 +356,6 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     tags: ["Electron", "Windows", "Vite", "NSIS"],
     gradient: "from-amber-600 to-orange-500",
     previewImage: "/artwork/desktop.svg",
-  },
-];
-
-export const TEAM_MEMBERS: TeamMember[] = [
-  {
-    id: "tm1",
-    name: "Alex Rivera",
-    role: "Founder & CTO",
-    bio: "10+ years building products at scale, now focused on bringing that same engineering quality to business budgets.",
-    initials: "AR",
-    gradient: "from-blue-500 to-purple-600",
-    socials: {
-      linkedin: "#",
-      github: "#",
-      twitter: "#",
-    },
-  },
-  {
-    id: "tm2",
-    name: "Jordan Kim",
-    role: "Lead Mobile Engineer",
-    bio: "React Native and Flutter specialist who's shipped apps for clinics, retailers, and local service businesses alike.",
-    initials: "JK",
-    gradient: "from-purple-500 to-pink-600",
-    socials: {
-      linkedin: "#",
-      github: "#",
-    },
-  },
-  {
-    id: "tm3",
-    name: "Sam Taylor",
-    role: "Head of Design",
-    bio: "Award-winning product designer, obsessed with making business software feel simple, trustworthy, and easy to use.",
-    initials: "ST",
-    gradient: "from-cyan-500 to-blue-600",
-    socials: {
-      linkedin: "#",
-      twitter: "#",
-    },
-  },
-  {
-    id: "tm4",
-    name: "Morgan Lee",
-    role: "Senior Full-Stack Engineer",
-    bio: "Next.js and Node.js expert who cares about building things small teams can maintain, not just ship.",
-    initials: "ML",
-    gradient: "from-green-500 to-cyan-600",
-    socials: {
-      linkedin: "#",
-      github: "#",
-    },
   },
 ];
 

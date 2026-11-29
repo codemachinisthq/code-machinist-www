@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { CompanyStory } from "@/components/about/CompanyStory";
 import { MissionVision } from "@/components/about/MissionVision";
-import { TeamSection } from "@/components/about/TeamSection";
 import { CtaSection } from "@/components/home/CtaSection";
 import { generatePageMetadata, aboutJsonLd } from "@/lib/seo";
 
@@ -45,7 +44,6 @@ export default function AboutPage() {
 
       <CompanyStory />
       <MissionVision />
-      <TeamSection />
       <CtaSection />
     </>
   );

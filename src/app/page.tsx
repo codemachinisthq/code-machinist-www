@@ -2,10 +2,8 @@ import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
 import { ServicesOverview } from "@/components/home/ServicesOverview";
 import { TechStackMarquee } from "@/components/home/TechStackMarquee";
-import { StatsSection } from "@/components/home/StatsSection";
 import { ProcessSection } from "@/components/home/ProcessSection";
 import { PortfolioTeaser } from "@/components/home/PortfolioTeaser";
-import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { NewsletterSection } from "@/components/home/NewsletterSection";
 import { CtaSection } from "@/components/home/CtaSection";
 import { organizationJsonLd } from "@/lib/seo";
@@ -27,10 +25,8 @@ export default function HomePage() {
       <HeroSection />
       <ServicesOverview />
       <TechStackMarquee />
-      <StatsSection />
       <ProcessSection />
       <PortfolioTeaser />
-      <TestimonialsSection />
       <NewsletterSection />
       <CtaSection />
     </>
